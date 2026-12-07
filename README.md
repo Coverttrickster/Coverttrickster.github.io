@@ -17,7 +17,7 @@ A single page with these sections:
 ### Featured projects
 
 - [solar-battery-sim](https://github.com/Coverttrickster/solar-battery-sim) (Solar Sizing Lab): sizes a solar array and home battery against a year of utility use and compares the bill before and after. [Live demo](https://coverttrickster.github.io/solar-battery-sim/)
-- [energy-usage-report](https://github.com/Coverttrickster/energy-usage-report): a utility analytics report for usage spikes, solar detection, likely causes, and a habit simulator (in progress)
+- [energy-usage-report](https://github.com/Coverttrickster/energy-usage-report): a utility analytics report that loads a year of hourly utility intervals and charts every hour, with a summary of the loaded file. [Live demo](https://coverttrickster.github.io/energy-usage-report/)
 
 ## How it's built
 
