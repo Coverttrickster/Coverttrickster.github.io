@@ -2,7 +2,7 @@
 
 Source for my personal portfolio site, which will be live at https://coverttrickster.github.io/.
 
-I'm a software engineer and UC Merced CSE graduate with 10+ years building solar monitoring SaaS tools (APIs, scenario reports) using Python, JavaScript, TypeScript, AWS, and Tailwind CSS.
+I'm a software engineer and UC Merced CSE graduate with 8+ years building solar monitoring SaaS tools (APIs, monitoring, analytical reports, sales tools) using Python, JavaScript, HTML, CSS, PostgreSQL, AWS, etc.
 
 ## Site layout plan
 
